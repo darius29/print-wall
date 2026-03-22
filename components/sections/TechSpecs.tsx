@@ -54,7 +54,7 @@ export default function TechSpecs() {
                     fontSize: "24px",
                     fontWeight: 500,
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.5)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.5)",
                     lineHeight: 1,
                   }}
                 >
@@ -148,7 +148,7 @@ export default function TechSpecs() {
           <div
             style={{
               background: "rgba(0,4,12,0.9)",
-              border: "1px solid rgba(0,240,255,0.2)",
+              border: "1px solid rgba(0,188,212,0.2)",
               borderRadius: "8px",
               height: "180px",
               position: "relative",
@@ -162,7 +162,7 @@ export default function TechSpecs() {
                 position: "absolute",
                 inset: 0,
                 backgroundImage:
-                  "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,240,255,0.03) 3px, rgba(0,240,255,0.03) 6px)",
+                  "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,188,212,0.03) 3px, rgba(0,188,212,0.03) 6px)",
                 pointerEvents: "none",
               }}
             />
@@ -176,7 +176,7 @@ export default function TechSpecs() {
                 height: "2px",
                 background:
                   "linear-gradient(to right, transparent, var(--laser-cyan), transparent)",
-                boxShadow: "0 0 12px rgba(0,240,255,0.6)",
+                boxShadow: "0 0 12px rgba(0,188,212,0.6)",
                 animation: "scan-beam 2s linear infinite",
               }}
             />
@@ -187,7 +187,7 @@ export default function TechSpecs() {
                 position: "absolute",
                 inset: 0,
                 backgroundImage:
-                  "linear-gradient(rgba(0,240,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(0,240,255,0.04) 1px, transparent 1px)",
+                  "linear-gradient(rgba(0,188,212,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(0,188,212,0.04) 1px, transparent 1px)",
                 backgroundSize: "24px 24px",
               }}
             />
@@ -208,7 +208,7 @@ export default function TechSpecs() {
                 style={{
                   fontFamily: "var(--font-mono)",
                   fontSize: "10px",
-                  color: "rgba(0,240,255,0.5)",
+                  color: "rgba(0,188,212,0.5)",
                   letterSpacing: "0.2em",
                 }}
               >
@@ -218,7 +218,7 @@ export default function TechSpecs() {
                 style={{
                   width: "120px",
                   height: "4px",
-                  background: "rgba(0,240,255,0.1)",
+                  background: "rgba(0,188,212,0.1)",
                   borderRadius: "2px",
                   overflow: "hidden",
                 }}
@@ -229,7 +229,7 @@ export default function TechSpecs() {
                     width: "65%",
                     background: "var(--laser-cyan)",
                     borderRadius: "2px",
-                    boxShadow: "0 0 8px rgba(0,240,255,0.6)",
+                    boxShadow: "0 0 8px rgba(0,188,212,0.6)",
                   }}
                 />
               </div>
@@ -237,7 +237,7 @@ export default function TechSpecs() {
                 style={{
                   fontFamily: "var(--font-mono)",
                   fontSize: "10px",
-                  color: "rgba(0,240,255,0.4)",
+                  color: "rgba(0,188,212,0.4)",
                   letterSpacing: "0.15em",
                 }}
               >

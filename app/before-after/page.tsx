@@ -24,7 +24,7 @@ const sliders = [
     surface: "Beton industrial",
     duration: "6h",
     beforeBg: "linear-gradient(135deg, #1a0e08 0%, #251507 40%, #1a1000 100%)",
-    afterBg: "linear-gradient(135deg, #00151a 0%, #002535 50%, rgba(0,240,255,0.12) 100%)",
+    afterBg: "linear-gradient(135deg, #00151a 0%, #002535 50%, rgba(0,188,212,0.12) 100%)",
   },
   {
     projectName: "Birou Corporativ",
@@ -38,7 +38,7 @@ const sliders = [
     surface: "Tencuială fină",
     duration: "8h",
     beforeBg: "linear-gradient(135deg, #120a04 0%, #1e1008 40%, #140c05 100%)",
-    afterBg: "linear-gradient(135deg, #001015 0%, #00202e 50%, rgba(0,240,255,0.08) 100%)",
+    afterBg: "linear-gradient(135deg, #001015 0%, #00202e 50%, rgba(0,188,212,0.08) 100%)",
   },
 ];
 
@@ -50,7 +50,7 @@ export default function BeforeAfterPage() {
         style={{
           padding: "140px 24px 80px",
           background:
-            "radial-gradient(ellipse at 50% 0%, rgba(0,240,255,0.06) 0%, transparent 60%)",
+            "radial-gradient(ellipse at 50% 0%, rgba(0,188,212,0.06) 0%, transparent 60%)",
           borderBottom: "1px solid var(--border)",
         }}
       >
@@ -98,7 +98,7 @@ export default function BeforeAfterPage() {
             <span
               style={{
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                textShadow: "0 0 20px rgba(0,188,212,0.4)",
               }}
             >
               DUPĂ
@@ -135,7 +135,7 @@ export default function BeforeAfterPage() {
             title={
               <>
                 Rezultate{" "}
-                <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,240,255,0.4)" }}>
+                <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,188,212,0.4)" }}>
                   Reale
                 </span>
               </>

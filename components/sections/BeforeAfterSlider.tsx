@@ -141,7 +141,7 @@ export default function BeforeAfterSlider({
           touchAction: "none",
           outline: "none",
           border: "1px solid rgba(124,58,237,0.25)",
-          boxShadow: "0 0 0 1px rgba(0,240,255,0.06)",
+          boxShadow: "0 0 0 1px rgba(0,188,212,0.06)",
         }}
       >
         {/* Before */}
@@ -171,7 +171,7 @@ export default function BeforeAfterSlider({
             transform: "translateX(-50%)",
             background: "var(--laser-cyan)",
             boxShadow:
-              "0 0 8px rgba(0,240,255,0.9), 0 0 20px rgba(0,240,255,0.4)",
+              "0 0 8px rgba(0,188,212,0.9), 0 0 20px rgba(0,188,212,0.4)",
             zIndex: 10,
             willChange: "left",
             pointerEvents: "none",
@@ -187,14 +187,14 @@ export default function BeforeAfterSlider({
               width: "40px",
               height: "40px",
               borderRadius: "50%",
-              border: "1.5px solid rgba(0,240,255,0.8)",
+              border: "1.5px solid rgba(0,188,212,0.8)",
               background: "rgba(6,4,15,0.88)",
               backdropFilter: "blur(10px)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
               boxShadow:
-                "0 0 12px rgba(0,240,255,0.45), inset 0 0 8px rgba(0,240,255,0.07)",
+                "0 0 12px rgba(0,188,212,0.45), inset 0 0 8px rgba(0,188,212,0.07)",
               pointerEvents: "all",
             }}
           >

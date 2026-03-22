@@ -27,7 +27,7 @@ const spaceSections = [
       "Durabilitate 5+ ani",
     ],
     color: "var(--accent-light)",
-    bg: "linear-gradient(135deg, rgba(124,58,237,0.1) 0%, rgba(0,240,255,0.05) 100%)",
+    bg: "linear-gradient(135deg, rgba(124,58,237,0.1) 0%, rgba(0,188,212,0.05) 100%)",
   },
   {
     id: "cafenele",
@@ -57,7 +57,7 @@ const spaceSections = [
       "Implementare rapidă — fără întreruperea activității",
     ],
     color: "var(--laser-cyan)",
-    bg: "linear-gradient(135deg, rgba(0,240,255,0.08) 0%, rgba(124,58,237,0.05) 100%)",
+    bg: "linear-gradient(135deg, rgba(0,188,212,0.08) 0%, rgba(124,58,237,0.05) 100%)",
   },
   {
     id: "cabinete",
@@ -72,7 +72,7 @@ const spaceSections = [
       "Aspect profesional",
     ],
     color: "var(--laser-green)",
-    bg: "linear-gradient(135deg, rgba(0,255,136,0.08) 0%, rgba(0,240,255,0.04) 100%)",
+    bg: "linear-gradient(135deg, rgba(0,255,136,0.08) 0%, rgba(0,188,212,0.04) 100%)",
   },
 ];
 
@@ -132,7 +132,7 @@ export default function TipuriSpatiiPage() {
             <span
               style={{
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                textShadow: "0 0 20px rgba(0,188,212,0.4)",
               }}
             >
               SPAȚII

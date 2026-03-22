@@ -47,7 +47,7 @@ export default function StatsTicker() {
                 fontWeight: 500,
                 letterSpacing: "0.2em",
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 12px rgba(0,240,255,0.5)",
+                textShadow: "0 0 12px rgba(0,188,212,0.5)",
               }}
             >
               {stat}
@@ -61,7 +61,7 @@ export default function StatsTicker() {
                 flexShrink: 0,
                 boxShadow: i % 2 === 0
                   ? "0 0 6px rgba(240,0,184,0.8)"
-                  : "0 0 6px rgba(0,240,255,0.8)",
+                  : "0 0 6px rgba(0,188,212,0.8)",
               }}
             />
           </span>

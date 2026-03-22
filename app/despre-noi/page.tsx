@@ -35,13 +35,6 @@ const advantages = [
       "Orice imagine, orice dimensiune. Echipa noastră de design creează sau adaptează grafica special pentru peretele tău.",
     color: "var(--accent-light)",
   },
-  {
-    icon: "🎨",
-    title: "Edith",
-    description:
-      "Orice imagine, orice dimensiune. Echipa noastră de design creează sau adaptează grafica special pentru peretele tău.",
-    color: "var(--accent-light)",
-  },
 ];
 
 export default function DesprePage() {
@@ -70,25 +63,6 @@ export default function DesprePage() {
             gap: "20px",
           }}
         >
-          <div
-            style={{
-              fontFamily: "var(--font-body)",
-              fontSize: "13px",
-              color: "var(--text-muted)",
-              display: "flex",
-              gap: "8px",
-              alignItems: "center",
-            }}
-          >
-            <Link
-              href="/"
-              style={{ color: "var(--text-muted)", textDecoration: "none" }}
-            >
-              Acasă
-            </Link>
-            <span>/</span>
-            <span style={{ color: "var(--text-secondary)" }}>Despre Noi</span>
-          </div>
           <NeonBadge color="violet" dot>
             Povestea noastră
           </NeonBadge>
@@ -132,7 +106,7 @@ export default function DesprePage() {
                   <span
                     style={{
                       color: "var(--laser-cyan)",
-                      textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                      textShadow: "0 0 16px rgba(0,188,212,0.4)",
                     }}
                   >
                     Print pe Perete
@@ -186,7 +160,7 @@ export default function DesprePage() {
                       fontSize: "28px",
                       fontWeight: 600,
                       color: "var(--laser-cyan)",
-                      textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                      textShadow: "0 0 16px rgba(0,188,212,0.4)",
                     }}
                   >
                     {stat.value}
@@ -231,7 +205,7 @@ export default function DesprePage() {
               <div
                 style={{
                   background: "rgba(0,4,12,0.9)",
-                  border: "1px solid rgba(0,240,255,0.2)",
+                  border: "1px solid rgba(0,188,212,0.2)",
                   borderRadius: "8px",
                   height: "120px",
                   position: "relative",
@@ -244,7 +218,7 @@ export default function DesprePage() {
                     position: "absolute",
                     inset: 0,
                     backgroundImage:
-                      "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,240,255,0.03) 3px, rgba(0,240,255,0.03) 6px)",
+                      "repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,188,212,0.03) 3px, rgba(0,188,212,0.03) 6px)",
                   }}
                 />
                 <div
@@ -255,7 +229,7 @@ export default function DesprePage() {
                     height: "2px",
                     background:
                       "linear-gradient(to right, transparent, var(--laser-cyan), transparent)",
-                    boxShadow: "0 0 12px rgba(0,240,255,0.6)",
+                    boxShadow: "0 0 12px rgba(0,188,212,0.6)",
                     animation: "scan-beam 2s linear infinite",
                   }}
                 />
@@ -274,7 +248,7 @@ export default function DesprePage() {
                     style={{
                       fontFamily: "var(--font-mono)",
                       fontSize: "10px",
-                      color: "rgba(0,240,255,0.5)",
+                      color: "rgba(0,188,212,0.5)",
                       letterSpacing: "0.2em",
                     }}
                   >
@@ -284,7 +258,7 @@ export default function DesprePage() {
                     style={{
                       width: "80px",
                       height: "3px",
-                      background: "rgba(0,240,255,0.1)",
+                      background: "rgba(0,188,212,0.1)",
                       borderRadius: "2px",
                       overflow: "hidden",
                     }}
@@ -348,7 +322,7 @@ export default function DesprePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   WallPrint ECO
@@ -440,7 +414,7 @@ export default function DesprePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Tehnice

@@ -9,7 +9,7 @@ interface GlassCardProps {
 }
 
 const staticGlow: Record<string, string> = {
-  cyan:   "0 0 24px rgba(0,240,255,0.14),  0 0 48px rgba(0,240,255,0.05)",
+  cyan:   "0 0 24px rgba(0,188,212,0.14),  0 0 48px rgba(0,188,212,0.05)",
   violet: "0 0 24px rgba(124,58,237,0.18), 0 0 48px rgba(124,58,237,0.07)",
   pink:   "0 0 24px rgba(240,0,184,0.14),  0 0 48px rgba(240,0,184,0.05)",
 };

@@ -38,7 +38,7 @@ const sliders = [
       "#1e1e20 0%, #27272a 50%, #1c1c1f 100%)",
     ].join(" "),
     afterBg: [
-      "radial-gradient(ellipse at 20% 70%, #00f0ff22 0%, transparent 50%),",
+      "radial-gradient(ellipse at 20% 70%, #00bcd422 0%, transparent 50%),",
       "radial-gradient(ellipse at 75% 30%, #7c3aed44 0%, transparent 55%),",
       "linear-gradient(160deg, #0a0520 0%, #150b35 50%, #1e1050 100%)",
     ].join(" "),
@@ -89,7 +89,7 @@ export default function HomePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 20px rgba(0,188,212,0.4)",
                   }}
                 >
                   După
@@ -134,7 +134,7 @@ export default function HomePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Suprafață
@@ -168,7 +168,7 @@ export default function HomePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Peretele Perfect
@@ -200,7 +200,7 @@ export default function HomePage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Tudox ECO
@@ -243,7 +243,7 @@ export default function HomePage() {
                   <span
                     style={{
                       color: "var(--laser-cyan)",
-                      textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                      textShadow: "0 0 16px rgba(0,188,212,0.4)",
                     }}
                   >
                     Realizate

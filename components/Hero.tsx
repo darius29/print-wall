@@ -23,7 +23,7 @@ export default function Hero() {
       <div
         className="absolute top-1/4 right-0 w-100 h-125 pointer-events-none"
         style={{
-          background: "radial-gradient(circle, rgba(0,240,255,0.08) 0%, transparent 65%)",
+          background: "radial-gradient(circle, rgba(0,188,212,0.08) 0%, transparent 65%)",
           filter: "blur(50px)",
         }}
       />
@@ -42,7 +42,7 @@ export default function Hero() {
         style={{
           height: "1px",
           background: "linear-gradient(to right, transparent 0%, var(--laser) 20%, var(--laser) 80%, transparent 100%)",
-          boxShadow: "0 0 12px var(--laser-glow), 0 0 30px rgba(0,240,255,0.15)",
+          boxShadow: "0 0 12px var(--laser-glow), 0 0 30px rgba(0,188,212,0.15)",
         }}
       />
 
@@ -50,7 +50,7 @@ export default function Hero() {
       <div
         className="absolute right-1/4 top-0 bottom-0 w-px pointer-events-none hidden xl:block"
         style={{
-          background: "linear-gradient(to bottom, transparent, rgba(0,240,255,0.12) 30%, rgba(0,240,255,0.12) 70%, transparent)",
+          background: "linear-gradient(to bottom, transparent, rgba(0,188,212,0.12) 30%, rgba(0,188,212,0.12) 70%, transparent)",
         }}
       />
 
@@ -104,7 +104,7 @@ export default function Hero() {
                 fontStyle: "italic",
                 color: "var(--laser)",
                 fontWeight: 400,
-                textShadow: "0 0 30px var(--laser-glow), 0 0 70px rgba(0,240,255,0.15)",
+                textShadow: "0 0 30px var(--laser-glow), 0 0 70px rgba(0,188,212,0.15)",
               }}
             >
               orice
@@ -199,12 +199,12 @@ export default function Hero() {
       <div className="w-full overflow-hidden animate-fade-up delay-800" style={{ height: "200px" }}>
         <div className="flex h-full gap-px">
           {[
-            { bg: "linear-gradient(160deg, #07071f 0%, #12103a 100%)", label: "Canvas", accent: "#00f0ff" },
+            { bg: "linear-gradient(160deg, #07071f 0%, #12103a 100%)", label: "Canvas", accent: "#00bcd4" },
             { bg: "linear-gradient(160deg, #0d0920 0%, #1e0a38 100%)", label: "Poster", accent: "#9b5de5" },
-            { bg: "linear-gradient(160deg, #080820 0%, #150e30 100%)", label: "Înrămat", accent: "#00f0ff" },
+            { bg: "linear-gradient(160deg, #080820 0%, #150e30 100%)", label: "Înrămat", accent: "#00bcd4" },
             { bg: "linear-gradient(160deg, #070718 0%, #14103a 100%)", label: "Metal", accent: "#f472b6" },
             { bg: "linear-gradient(160deg, #06061a 0%, #0e0a24 100%)", label: "Panoramic", accent: "#9b5de5" },
-            { bg: "linear-gradient(160deg, #080918 0%, #120828 100%)", label: "Personalizat", accent: "#00f0ff" },
+            { bg: "linear-gradient(160deg, #080918 0%, #120828 100%)", label: "Personalizat", accent: "#00bcd4" },
           ].map((item, i) => (
             <div
               key={i}

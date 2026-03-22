@@ -19,7 +19,7 @@ export default function PortofoliuPage() {
         style={{
           padding: "140px 24px 80px",
           background:
-            "radial-gradient(ellipse at 50% 0%, rgba(0,240,255,0.08) 0%, transparent 60%)",
+            "radial-gradient(ellipse at 50% 0%, rgba(0,188,212,0.08) 0%, transparent 60%)",
           borderBottom: "1px solid var(--border)",
         }}
       >
@@ -67,7 +67,7 @@ export default function PortofoliuPage() {
             <span
               style={{
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                textShadow: "0 0 20px rgba(0,188,212,0.4)",
               }}
             >
               FOLIU
@@ -104,7 +104,7 @@ export default function PortofoliuPage() {
             title={
               <>
                 Proiecte{" "}
-                <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,240,255,0.4)" }}>
+                <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,188,212,0.4)" }}>
                   Realizate
                 </span>
               </>
