@@ -33,8 +33,8 @@ export default function Header() {
           background: "rgba(2,2,9,0.92)",
           backdropFilter: "blur(20px)",
           WebkitBackdropFilter: "blur(20px)",
-          borderBottom: "1px solid rgba(0,240,255,0.1)",
-          boxShadow: "0 4px 32px rgba(0,0,0,0.6), 0 0 40px rgba(0,240,255,0.04)",
+          borderBottom: "1px solid rgba(0,188,212,0.1)",
+          boxShadow: "0 4px 32px rgba(0,0,0,0.6), 0 0 40px rgba(0,188,212,0.04)",
         } : {}}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
@@ -43,8 +43,8 @@ export default function Header() {
             <div
               className="w-8 h-8 flex items-center justify-center relative"
               style={{
-                border: "1.5px solid rgba(0,240,255,0.4)",
-                boxShadow: "0 0 12px rgba(0,240,255,0.25), inset 0 0 12px rgba(0,240,255,0.04)",
+                border: "1.5px solid rgba(0,188,212,0.4)",
+                boxShadow: "0 0 12px rgba(0,188,212,0.25), inset 0 0 12px rgba(0,188,212,0.04)",
               }}
             >
               <span
@@ -154,7 +154,7 @@ export default function Header() {
           className="absolute inset-0 pointer-events-none"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px)",
+              "linear-gradient(rgba(0,188,212,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,188,212,0.03) 1px, transparent 1px)",
             backgroundSize: "60px 60px",
           }}
         />

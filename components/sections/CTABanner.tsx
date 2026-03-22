@@ -94,7 +94,7 @@ export default function CTABanner() {
             fontWeight: 900,
             color: "var(--laser-cyan)",
             textShadow:
-              "0 0 20px rgba(0,240,255,0.6), 0 0 60px rgba(0,240,255,0.2)",
+              "0 0 20px rgba(0,188,212,0.6), 0 0 60px rgba(0,188,212,0.2)",
             margin: 0,
             lineHeight: 1.05,
           }}

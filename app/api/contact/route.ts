@@ -37,7 +37,7 @@ function buildEmailHtml(data: ContactPayload): string {
 <style>
   body { font-family: Arial, sans-serif; background: #06040F; color: #F0ECF8; margin: 0; padding: 20px; }
   .container { max-width: 600px; margin: 0 auto; }
-  h1 { color: #00F0FF; border-bottom: 1px solid rgba(0,240,255,0.2); padding-bottom: 12px; }
+  h1 { color: #00BCD4; border-bottom: 1px solid rgba(0,188,212,0.2); padding-bottom: 12px; }
   h2 { color: #9D5CF5; font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin: 24px 0 8px; }
   .field { margin-bottom: 10px; }
   .label { font-size: 12px; color: #6B5A8A; text-transform: uppercase; letter-spacing: 0.08em; }

@@ -44,7 +44,7 @@ export default function WhatsAppFloat() {
             fontSize: "13px",
             color: "var(--text-primary)",
             whiteSpace: "nowrap",
-            boxShadow: "0 0 16px rgba(0,240,255,0.15)",
+            boxShadow: "0 0 16px rgba(0,188,212,0.15)",
           }}
         >
           Scrie-ne pe WhatsApp

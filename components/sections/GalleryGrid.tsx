@@ -71,7 +71,7 @@ function Lightbox({ item, onClose }: LightboxProps) {
           borderRadius: "16px",
           overflow: "hidden",
           border: "1px solid var(--border-laser)",
-          boxShadow: "0 0 60px rgba(0,240,255,0.15)",
+          boxShadow: "0 0 60px rgba(0,188,212,0.15)",
           background: item.bg,
           position: "relative",
           aspectRatio: "16/9",
@@ -124,7 +124,7 @@ function Lightbox({ item, onClose }: LightboxProps) {
               fontSize: "22px",
               fontWeight: 700,
               color: "var(--laser-cyan)",
-              textShadow: "0 0 16px rgba(0,240,255,0.5)",
+              textShadow: "0 0 16px rgba(0,188,212,0.5)",
               marginBottom: "4px",
             }}
           >
@@ -182,13 +182,13 @@ export default function GalleryGrid({ limit }: GalleryGridProps) {
                 ? "1.5px solid var(--laser-cyan)"
                 : "1.5px solid var(--border)",
               background: activeCategory === cat
-                ? "rgba(0,240,255,0.08)"
+                ? "rgba(0,188,212,0.08)"
                 : "transparent",
               color: activeCategory === cat
                 ? "var(--laser-cyan)"
                 : "var(--text-secondary)",
               boxShadow: activeCategory === cat
-                ? "0 0 12px rgba(0,240,255,0.15)"
+                ? "0 0 12px rgba(0,188,212,0.15)"
                 : "none",
             }}
           >

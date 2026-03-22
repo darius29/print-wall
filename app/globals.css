@@ -11,7 +11,7 @@
   --color-bg-inset: #100c20;
   --color-accent: #7c3aed;
   --color-accent-light: #9d5cf5;
-  --color-laser-cyan: #00f0ff;
+  --color-laser-cyan: #00bcd4;
   --color-laser-pink: #f000b8;
   --color-laser-green: #00ff88;
   --color-text-primary: #f0ecf8;
@@ -108,14 +108,14 @@
   --accent: #7c3aed;
   --accent-light: #9d5cf5;
   --accent-glow: rgba(124, 58, 237, 0.35);
-  --laser-cyan: #00f0ff;
+  --laser-cyan: #00bcd4;
   --laser-pink: #f000b8;
   --laser-green: #00ff88;
   --text-primary: #f0ecf8;
   --text-secondary: #a898c8;
   --text-muted: #6b5a8a;
   --border: rgba(124, 58, 237, 0.2);
-  --border-laser: rgba(0, 240, 255, 0.25);
+  --border-laser: rgba(0, 188, 212, 0.25);
 
   /* === CTA BUTTON TOKENS === */
   --primary: #7c3aed;

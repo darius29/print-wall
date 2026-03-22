@@ -16,8 +16,8 @@ export default function MarqueeBanner() {
       className="w-full py-4 overflow-hidden relative"
       style={{
         background: "var(--deep)",
-        borderTop: "1px solid rgba(0,240,255,0.08)",
-        borderBottom: "1px solid rgba(0,240,255,0.08)",
+        borderTop: "1px solid rgba(0,188,212,0.08)",
+        borderBottom: "1px solid rgba(0,188,212,0.08)",
       }}
     >
       {/* Laser edge glows */}

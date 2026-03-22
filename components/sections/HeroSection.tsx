@@ -30,10 +30,10 @@ export default function HeroSection() {
 
     const beamColors = [
       { stroke: "rgba(124,58,237,0.25)", grad: "rgba(124,58,237,0.35)" },
-      { stroke: "rgba(0,240,255,0.25)", grad: "rgba(0,240,255,0.35)" },
+      { stroke: "rgba(0,188,212,0.25)", grad: "rgba(0,188,212,0.35)" },
       { stroke: "rgba(240,0,184,0.25)", grad: "rgba(240,0,184,0.35)" },
     ];
-    const particleColors = ["#00F0FF", "#9D5CF5", "#F000B8"];
+    const particleColors = ["#00BCD4", "#9D5CF5", "#F000B8"];
 
     const particles: Particle[] = Array.from({ length: 50 }, () => ({
       x: Math.random() * window.innerWidth,
@@ -223,7 +223,6 @@ export default function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.35 }}
           style={{
-            fontFamily: "var(--font-display)",
             fontSize: "clamp(48px, 7vw, 88px)",
             fontWeight: 900,
             lineHeight: 1.1,
@@ -252,13 +251,13 @@ export default function HeroSection() {
           <span
             style={{
               display: "block",
-              color: "#00F0FF",
+              color: "#00BCD4",
               letterSpacing: "0.04em",
               textShadow: [
-                "0 0 12px rgba(0,240,255,0.95)",
-                "0 0 30px rgba(0,240,255,0.65)",
-                "0 0 70px rgba(0,240,255,0.35)",
-                "0 0 120px rgba(0,240,255,0.15)",
+                "0 0 12px rgba(0,188,212,0.95)",
+                "0 0 30px rgba(0,188,212,0.65)",
+                "0 0 70px rgba(0,188,212,0.35)",
+                "0 0 120px rgba(0,188,212,0.15)",
               ].join(", "),
             }}
           >
@@ -333,7 +332,7 @@ export default function HeroSection() {
                   fontSize: "20px",
                   fontWeight: 500,
                   color: "var(--laser-cyan)",
-                  textShadow: "0 0 16px rgba(0,240,255,0.5)",
+                  textShadow: "0 0 16px rgba(0,188,212,0.5)",
                   letterSpacing: "0.05em",
                 }}
               >

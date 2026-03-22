@@ -100,7 +100,7 @@ export default function Navbar() {
                 fontWeight: 700,
                 color: "var(--laser-cyan)",
                 letterSpacing: "0.08em",
-                textShadow: "0 0 16px rgba(0,240,255,0.5)",
+                textShadow: "0 0 16px rgba(0,188,212,0.5)",
               }}
             >
               ECO
@@ -146,7 +146,7 @@ export default function Navbar() {
                         right: 0,
                         height: "1.5px",
                         background: "var(--laser-cyan)",
-                        boxShadow: "0 0 8px rgba(0,240,255,0.6)",
+                        boxShadow: "0 0 8px rgba(0,188,212,0.6)",
                       }}
                     />
                   )}

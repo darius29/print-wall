@@ -113,7 +113,7 @@ export default function Footer() {
                   fontWeight: 700,
                   color: "var(--laser-cyan)",
                   letterSpacing: "0.08em",
-                  textShadow: "0 0 12px rgba(0,240,255,0.4)",
+                  textShadow: "0 0 12px rgba(0,188,212,0.4)",
                 }}
               >
                 ECO
@@ -156,7 +156,7 @@ export default function Footer() {
                   onMouseEnter={(e) => {
                     e.currentTarget.style.borderColor = "var(--border-laser)";
                     e.currentTarget.style.color = "var(--laser-cyan)";
-                    e.currentTarget.style.boxShadow = "0 0 12px rgba(0,240,255,0.2)";
+                    e.currentTarget.style.boxShadow = "0 0 12px rgba(0,188,212,0.2)";
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.borderColor = "var(--border)";

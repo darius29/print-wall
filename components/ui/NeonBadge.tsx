@@ -9,9 +9,9 @@ interface NeonBadgeProps {
 const colorMap = {
   cyan: {
     text: "var(--laser-cyan)",
-    border: "rgba(0,240,255,0.3)",
+    border: "rgba(0,188,212,0.3)",
     dotBg: "var(--laser-cyan)",
-    dotShadow: "0 0 6px rgba(0,240,255,0.8)",
+    dotShadow: "0 0 6px rgba(0,188,212,0.8)",
   },
   green: {
     text: "var(--laser-green)",

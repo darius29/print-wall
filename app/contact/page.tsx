@@ -101,7 +101,7 @@ export default function ContactPage() {
             <span
               style={{
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                textShadow: "0 0 20px rgba(0,188,212,0.4)",
               }}
             >
               TACT
@@ -141,7 +141,7 @@ export default function ContactPage() {
               title={
                 <>
                   Spune-ne{" "}
-                  <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,240,255,0.4)" }}>
+                  <span style={{ color: "var(--laser-cyan)", textShadow: "0 0 16px rgba(0,188,212,0.4)" }}>
                     ce îți dorești
                   </span>
                 </>

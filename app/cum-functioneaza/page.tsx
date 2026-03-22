@@ -22,7 +22,7 @@ export default function CumFunctioneazaPage() {
         style={{
           padding: "140px 24px 80px",
           background:
-            "radial-gradient(ellipse at 50% 0%, rgba(0,240,255,0.08) 0%, transparent 60%)",
+            "radial-gradient(ellipse at 50% 0%, rgba(0,188,212,0.08) 0%, transparent 60%)",
           borderBottom: "1px solid var(--border)",
         }}
       >
@@ -75,7 +75,7 @@ export default function CumFunctioneazaPage() {
             <span
               style={{
                 color: "var(--laser-cyan)",
-                textShadow: "0 0 20px rgba(0,240,255,0.4)",
+                textShadow: "0 0 20px rgba(0,188,212,0.4)",
               }}
             >
               FUNCȚIONEAZĂ
@@ -116,7 +116,7 @@ export default function CumFunctioneazaPage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Spre Peretele Ideal
@@ -174,7 +174,7 @@ export default function CumFunctioneazaPage() {
                 <span
                   style={{
                     color: "var(--laser-cyan)",
-                    textShadow: "0 0 16px rgba(0,240,255,0.4)",
+                    textShadow: "0 0 16px rgba(0,188,212,0.4)",
                   }}
                 >
                   Reală
@@ -187,7 +187,7 @@ export default function CumFunctioneazaPage() {
             surface="Tencuială gletuit"
             duration="5h"
             beforeBg="linear-gradient(135deg, #181818 0%, #282828 50%, #1a1a1a 100%)"
-            afterBg="linear-gradient(135deg, #0a0020 0%, #18003a 40%, #200050 80%, rgba(0,240,255,0.1) 100%)"
+            afterBg="linear-gradient(135deg, #0a0020 0%, #18003a 40%, #200050 80%, rgba(0,188,212,0.1) 100%)"
           />
         </div>
       </section>

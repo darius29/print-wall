@@ -77,7 +77,7 @@ const spaces: SpaceItem[] = [
     description:
       "Transformă orice cameră într-un spațiu unic cu artă murală personalizată. Living, dormitor sau hol — pereții vorbesc despre tine.",
     icon: <HomeIcon />,
-    gradient: "linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(0,240,255,0.05) 100%)",
+    gradient: "linear-gradient(135deg, rgba(124,58,237,0.15) 0%, rgba(0,188,212,0.05) 100%)",
     dotColor: "var(--accent-light)",
   },
   {
@@ -95,7 +95,7 @@ const spaces: SpaceItem[] = [
     description:
       "Spații de lucru inspiraționale care cresc productivitatea. Branding pe pereți, valori de companie sau artă abstractă.",
     icon: <BriefcaseIcon />,
-    gradient: "linear-gradient(135deg, rgba(0,240,255,0.1) 0%, rgba(124,58,237,0.08) 100%)",
+    gradient: "linear-gradient(135deg, rgba(0,188,212,0.1) 0%, rgba(124,58,237,0.08) 100%)",
     dotColor: "var(--laser-cyan)",
   },
   {
@@ -104,7 +104,7 @@ const spaces: SpaceItem[] = [
     description:
       "Medii calme și profesionale pentru pacienți. Peisaje naturale sau designuri liniștitoare care reduc anxietatea.",
     icon: <HeartIcon />,
-    gradient: "linear-gradient(135deg, rgba(0,255,136,0.1) 0%, rgba(0,240,255,0.06) 100%)",
+    gradient: "linear-gradient(135deg, rgba(0,255,136,0.1) 0%, rgba(0,188,212,0.06) 100%)",
     dotColor: "var(--laser-green)",
   },
   {
@@ -122,7 +122,7 @@ const spaces: SpaceItem[] = [
     description:
       "Vitrine și spații comerciale cu impact vizual maxim. Brandingul vizual crește vânzările și fidelizează clienții.",
     icon: <ShoppingBagIcon />,
-    gradient: "linear-gradient(135deg, rgba(240,0,184,0.1) 0%, rgba(0,240,255,0.08) 100%)",
+    gradient: "linear-gradient(135deg, rgba(240,0,184,0.1) 0%, rgba(0,188,212,0.08) 100%)",
     dotColor: "var(--laser-pink)",
   },
 ];

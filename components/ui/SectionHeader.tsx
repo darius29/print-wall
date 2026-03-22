@@ -49,7 +49,7 @@ export default function SectionHeader({
           color: "var(--text-primary)",
           lineHeight: 1.1,
           letterSpacing: "-0.01em",
-          textShadow: titleGlow ? "0 0 40px rgba(0,240,255,0.2)" : undefined,
+          textShadow: titleGlow ? "0 0 40px rgba(0,188,212,0.2)" : undefined,
         }}
       >
         {title}
